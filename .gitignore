@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.next.static/
+.out/
+.vercel/
+.env*
+npm-debug.log*
+yarn*.log
+pnpm*.log
+.DS_Store
+.idea/
+.vscode/

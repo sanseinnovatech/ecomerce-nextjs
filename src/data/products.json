@@ -1,0 +1,44 @@
+[
+  {
+    "id": "p1",
+    "slug": "herbal-segar",
+    "name": "Herbal Segar",
+    "description": "Ramuan herbal segar pilihan untuk kesehatan.",
+    "price": 35000
+  },
+  {
+    "id": "p2",
+    "slug": "teh-bunga",
+    "name": "Teh Bunga",
+    "description": "Teh bunga wangi dengan manfaat relaksasi.",
+    "price": 28000
+  },
+  {
+    "id": "p3",
+    "slug": "kopi-arabika",
+    "name": "Kopi Arabika",
+    "description": "Biji kopi arabika premium, panggang medium.",
+    "price": 65000
+  },
+  {
+    "id": "p4",
+    "slug": "madu-hutan",
+    "name": "Madu Hutan",
+    "description": "Madu murni dari hutan, tanpa campuran.",
+    "price": 78000
+  },
+  {
+    "id": "p5",
+    "slug": "minyak-kelapa-murni",
+    "name": "Minyak Kelapa Murni",
+    "description": "Cocok untuk memasak sehat dan perawatan rambut.",
+    "price": 45000
+  },
+  {
+    "id": "p6",
+    "slug": "sabun-olahan-alami",
+    "name": "Sabun Olahan Alami",
+    "description": "Sabun handmade dengan bahan alami, lembut di kulit.",
+    "price": 22000
+  }
+]

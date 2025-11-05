@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: 255 255 255;
+  --fg: 17 24 39;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: 17 24 39;
+    --fg: 243 244 246;
+  }
+}
+
+html, body, #__next { height: 100%; }
+
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--fg));
+}
+
+.container-max {
+  @apply max-w-6xl mx-auto px-4;
+}
+.card {
+  @apply rounded-2xl border border-gray-200/60 dark:border-gray-800/60 bg-white/60 dark:bg-gray-900/50 backdrop-blur p-4 shadow-soft;
+}
+
+.btn {
+  @apply inline-flex items-center gap-2 rounded-xl px-4 py-2 font-medium ring-1 ring-black/5 hover:shadow;
+}
+.btn-primary {
+  @apply bg-brand text-white hover:bg-brand-dark;
+}
+.badge {
+  @apply inline-flex items-center rounded-full text-xs px-2.5 py-1 ring-1 ring-brand/20 bg-brand/10 text-brand;
+}
